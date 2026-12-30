@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:050506,50:5c0a0a,100:ff2d2d&height=180&section=header&text=Lua%20Exercises&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=my%20first%20steps%20in%20Lua&descSize=17&descAlignY=58&animation=fadeIn)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:050506,50:5c0a0a,100:ff2d2d&height=180&section=header&text=Lua%20Exercises&fontColor=ffffff&fontSize=50&fontAlignY=42&animation=fadeIn)
 
 ![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&color=FF4D4D&center=true&vCenter=true&width=500&lines=leaf%40red%3A~%24+lua+main.lua)
 
