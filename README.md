@@ -37,3 +37,9 @@ All exercise files are in `exercises/`.
 ## What I practiced
 
 `io.read` / `io.write` • `tonumber` • `if` / `elseif` • functions • `for` loops • tables and `ipairs` • `dofile`
+
+<div align="center">
+
+![moon](moon.gif)
+
+</div>
