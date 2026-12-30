@@ -7,7 +7,11 @@
 Small exercises with an interactive menu.
 
 </div>
+<div align="center">
 
+![moon](moon.gif)
+
+</div>
 ## Run
 
 You need Lua installed (check with `lua -v`).
@@ -38,8 +42,3 @@ All exercise files are in `exercises/`.
 
 `io.read` / `io.write` • `tonumber` • `if` / `elseif` • functions • `for` loops • tables and `ipairs` • `dofile`
 
-<div align="center">
-
-![moon](moon.gif)
-
-</div>
