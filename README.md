@@ -12,6 +12,7 @@ Small exercises with an interactive menu.
 ![moon](moon.gif)
 
 </div>
+
 ## Run
 
 You need Lua installed (check with `lua -v`).
